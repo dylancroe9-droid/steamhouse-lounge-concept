@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Steamhouse Lounge | Design concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d1f2d;--navy-2:#143047;--sun:#f4b534;--paper:#f7f2e8;--ink:#14222e;--soft:#566573}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font:400 17.5px/1.6 'Source Sans 3',sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:Oswald,sans-serif;text-transform:uppercase;line-height:1.08;letter-spacing:.01em}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:12px}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.ribbon{background:#fff3c4;color:#241c05;text-align:center;font-size:.86rem;font-weight:700;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:74px}
+.logo{text-decoration:none;font:700 1.4rem Oswald,sans-serif;text-transform:uppercase;line-height:1.1}
+.logo span{display:block;font:600 .72rem 'Source Sans 3',sans-serif;letter-spacing:.24em;color:var(--sun)}
+nav{display:flex;gap:26px;font-weight:600}
+nav a{text-decoration:none}
+nav a:hover{color:var(--sun)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;border-radius:4px;text-decoration:none;font:500 1rem Oswald,sans-serif;text-transform:uppercase;letter-spacing:.05em;border:2px solid var(--sun)}
+.btn-sun{background:var(--sun);color:var(--navy)}
+.btn-sun:hover{background:#ffc852}
+.btn-line{color:var(--sun)}
+.btn-line:hover{background:var(--sun);color:var(--navy)}
+.hero{background:var(--navy);color:#fff;padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
+.eyebrow{color:var(--sun);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.82rem;margin-bottom:14px}
+h1{font-size:clamp(2.4rem,5vw,3.7rem);margin-bottom:18px}
+.hero p.lead{color:#c3d2de;font-size:1.18rem;max-width:44ch;margin-bottom:28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero img{width:100%;aspect-ratio:879/514;object-fit:cover;border-radius:8px;border:6px solid #fff;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+section.pad{padding:80px 0}
+.intro{color:var(--soft);max-width:60ch;margin-bottom:34px}
+.specials{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.day{background:#fff;border-top:6px solid var(--sun);border-radius:6px;padding:24px 24px 28px;box-shadow:0 14px 30px -22px rgba(13,31,45,.5)}
+.day h3{font-size:1.5rem;margin-bottom:14px}
+.day p{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed #d8cdb8}
+.day p b{white-space:nowrap}
+.note{margin-top:16px;font-size:.9rem;color:var(--soft)}
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.photos figure{background:#fff;border-radius:8px;overflow:hidden}
+.photos img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.photos figcaption{font:500 1.05rem Oswald,sans-serif;text-transform:uppercase;padding:12px 14px}
+.place{background:var(--navy-2);color:#fff}
+.place .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:52px;align-items:center}
+.place p{color:#c3d2de;margin-bottom:14px}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.collage img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+.collage img.wide{grid-column:1/-1;aspect-ratio:439/198}
+.collage img.tall{aspect-ratio:3/4}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{background:#fff;border-radius:8px;padding:34px}
+.panel h3{font-size:1.6rem;margin-bottom:12px}
+.panel p{color:var(--soft);margin-bottom:14px}
+.panel.sun{background:var(--sun)}
+.panel.sun p{color:#3b2c05}
+.visit{background:var(--navy);color:#fff}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+.visit a{color:var(--sun)}
+.visit a.btn-sun{color:var(--navy)}
+.visit table{width:100%;border-collapse:collapse}
+.visit td{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.visit td:last-child{text-align:right;font-weight:700}
+.visit small{display:block;margin-top:16px;color:#9db1c1}
+footer{background:#08151f;color:#8ea2b2;font-size:.9rem;padding:26px 0}
+.callbar{display:none}
+@media(max-width:900px){.hero .wrap,.place .wrap,.visit .wrap,.two{grid-template-columns:1fr;gap:34px}.specials{grid-template-columns:1fr}.photos{grid-template-columns:1fr 1fr}nav{display:none}}
+@media(max-width:620px){
+  .hero{padding:36px 0 50px}
+  section.pad{padding:56px 0}
+  .bar .btn{display:none}
+  footer{padding-bottom:100px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:13px 10px;background:var(--navy);border-top:1px solid var(--sun)}
+  .callbar .btn{width:100%;padding:11px 6px;white-space:nowrap}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Design concept for Steamhouse Lounge by Dylan Roe, <a href="tel:+14042451926">(404) 245-1926</a>. Not their official website.</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Steamhouse Lounge<span>MIDTOWN ATLANTA</span></a>
+    <nav><a href="#specials">Specials</a><a href="#food">Food</a><a href="#events">Events</a><a href="#visit">Visit</a></nav>
+    <a class="btn btn-sun" href="tel:+14042337980">(404) 233-7980</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">11th and West Peachtree</p>
+      <h1>Fresh seafood. Cold beer. Big deck.</h1>
+      <p class="lead">A Buckhead institution for two decades, serving Midtown since 2008 with raw and chargrilled oysters, lobster bisque and our signature Goombay Smash.</p>
+      <div class="actions">
+        <a class="btn btn-sun" href="#specials">Daily specials</a>
+        <a class="btn btn-line" href="#visit">Hours and location</a>
+      </div>
+    </div>
+    <img data-w="1100" src="http://www.steamhouselounge.com/img/Steamhouse-Front-Web2.jpg" alt="The blue Steamhouse Lounge building with its upstairs deck">
+  </div>
+</section>
+
+<section class="pad" id="specials">
+  <div class="wrap">
+    <h2>Daily specials</h2>
+    <p class="intro">Start the week right.</p>
+    <div class="specials">
+      <div class="day"><h3>Monday</h3><p><span>1 lb snow crab</span><b>$20</b></p><p><span>Goombay Smash</span><b>$6</b></p></div>
+      <div class="day"><h3>Tuesday</h3><p><span>Campo Bravo margarita</span><b>$6.50</b></p></div>
+      <div class="day"><h3>Wednesday</h3><p><span>Dozen raw oysters</span><b>$15</b></p><p><span>Half dozen chargrilled oysters</span><b>$10</b></p><p><span>House wine</span><b>$5.50</b></p></div>
+    </div>
+    <p class="note">Menu items and prices are subject to change.</p>
+  </div>
+</section>
+
+<section class="pad" id="food" style="padding-top:0">
+  <div class="wrap">
+    <h2>Out of the kitchen</h2>
+    <p class="intro">The freshest seafood, plus the baskets and plates that go with it.</p>
+    <div class="photos">
+      <figure><img data-w="640" src="http://www.steamhouselounge.com/img/Dozen-Raw-Oysters-web.jpg" alt="A dozen raw oysters with cocktail sauce"><figcaption>Raw oysters</figcaption></figure>
+      <figure><img data-w="640" src="http://www.steamhouselounge.com/img/Basket-of-Catfish-web.jpg" alt="Fried catfish basket with fries and hush puppies"><figcaption>Catfish basket</figcaption></figure>
+      <figure><img data-w="640" src="http://www.steamhouselounge.com/img/Chicken-Finger-Basket-web.jpg" alt="Chicken finger basket with fries"><figcaption>Chicken fingers</figcaption></figure>
+      <figure><img data-w="640" src="http://www.steamhouselounge.com/img/Chilli-Nachoes-web.jpg" alt="Skillet of chili nachos"><figcaption>Chili nachos</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="pad place">
+  <div class="wrap">
+    <div>
+      <h2>The same laid-back place</h2>
+      <p>We packed up our bars, staff, good food and beer on ice and moved from Buckhead to Midtown in July 2008, bringing plenty of the original with us.</p>
+      <p>Tables and booths on two levels inside, a wrap-around deck outside, and patio dining with an outdoor bar.</p>
+    </div>
+    <div class="collage">
+      <img class="wide" data-w="900" src="http://www.steamhouselounge.com/img/Kitchen%20Front%20door%20Web.jpg" alt="Dining room with wooden tables and red kitchen doors">
+      <img class="tall" data-w="500" src="http://www.steamhouselounge.com/img/Beer-on-Wall.jpg" alt="Wall of collected beer cans">
+      <img class="tall" data-w="500" src="http://www.steamhouselounge.com/img/Side-Entrance-Wall-Web.jpg" alt="Painted Steamhouse Lounge sign">
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="events">
+  <div class="wrap two">
+    <div class="panel sun">
+      <h3>Atlanta's original Oysterfest</h3>
+      <p>Roasted and chargrilled oysters, Lowcountry shrimp boil, po'boys, lobster bisque, a full bar and live music.</p>
+      <p><b>The 38th annual Steamhouse Lounge Oysterfest was held in February 2026.</b></p>
+    </div>
+    <div class="panel">
+      <h3>Private parties</h3>
+      <p>Our semi-private room seats 16. The rental fee is $125 Monday to Thursday and $250 Friday to Sunday.</p>
+      <p>Call the general manager to book.</p>
+      <a class="btn btn-sun" href="tel:+14042337980">Book the room</a>
+    </div>
+  </div>
+</section>
+
+<section class="pad visit" id="visit">
+  <div class="wrap">
+    <div>
+      <h2>Come see us</h2>
+      <p>1051 West Peachtree Street<br>Corner of 11th Street, Midtown Atlanta</p>
+      <p style="margin:14px 0 24px">Phone <a href="tel:+14042337980">(404) 233-7980</a><br>Email <a href="mailto:steamhouselounge@gmail.com">steamhouselounge@gmail.com</a></p>
+      <div class="actions">
+        <a class="btn btn-sun" href="https://www.google.com/maps/search/?api=1&amp;query=1051+West+Peachtree+St+Atlanta+GA">Get directions</a>
+        <a class="btn btn-line" href="https://order.toasttab.com/egiftcards/steamhouse-lounge-1051-w-peachtree-st-nw">Gift cards</a>
+      </div>
+    </div>
+    <div>
+      <h2>Hours</h2>
+      <table>
+        <tr><td>Monday to Friday</td><td>11:30 am to 10 pm</td></tr>
+        <tr><td>Saturday and Sunday</td><td>12 pm to 10 pm</td></tr>
+      </table>
+      <small>Holiday hours differ. Please call ahead.</small>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Steamhouse Lounge, 1051 West Peachtree Street, Atlanta, Georgia</div></footer>
+
+<div class="callbar"><a class="btn btn-sun" href="tel:+14042337980">Call now</a></div>
+</body>
+</html>
